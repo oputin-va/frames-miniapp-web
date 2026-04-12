@@ -1,0 +1,8 @@
+:8080 {
+	root * /srv
+	encode zstd gzip
+	file_server
+
+	# SPA fallback: let Caddy return index.html for client-side routes.
+	try_files {path} /index.html
+}

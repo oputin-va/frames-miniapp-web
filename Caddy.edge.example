@@ -1,0 +1,3 @@
+miniapp.example.com {
+	reverse_proxy frames-miniapp-web:8080
+}

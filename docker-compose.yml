@@ -1,0 +1,15 @@
+services:
+  frames-miniapp-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    expose:
+      - "8080"
+    networks:
+      - edge
+
+networks:
+  edge:
+    external: true
+    name: edge-caddy
